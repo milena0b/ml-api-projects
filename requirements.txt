@@ -1,0 +1,14 @@
+# Основные
+flask>=2.3.0
+transformers>=4.30.0
+torch>=2.0.0
+torchvision>=0.15.0
+pillow>=10.0.0
+
+# Тестирование
+pytest>=7.4.0
+requests>=2.31.0
+
+# Дополнительно для LLM
+accelerate>=0.20.0
+huggingface_hub>=0.20.0
